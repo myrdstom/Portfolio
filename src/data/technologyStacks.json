@@ -1,12 +1,10 @@
 {
   "technologies": [
-    "Javascript (ES6+)",
     "TypeScript",
     "React",
-    "React",
-    "T-SQL",
-    "HTML & (S)CSS",
-    "Docker",
-    "AWS"
+    "React Query",
+    "Node",
+    "Express",
+    "Julia"
   ]
 }

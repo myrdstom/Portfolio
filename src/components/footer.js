@@ -1,17 +1,7 @@
 import React from "react"
 
-const Footer = () => {
-  return (
-    <footer className="footer-container">
-      <a
-        href="https://github.com/myrdstom/"
-        target="_blank"
-        rel="noreferrer noopener"
-      >
-        <p className="content">Designed and Built by Paul Kayongo</p>
-      </a>
-    </footer>
-  )
-}
+const Footer = () => (
+  <footer className="site-footer">Designed and built by Paul Kayongo</footer>
+)
 
 export default Footer

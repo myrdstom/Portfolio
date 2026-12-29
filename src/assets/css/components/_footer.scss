@@ -1,21 +1,5 @@
-.footer-container {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background-color: $dark-background;
-}
-
-.footer-container a {
-  text-decoration: none;
-}
-
-.footer-container .content {
-  margin: 2rem;
-  font-size: 0.7rem;
-  color: $heading-color;
-  transition: color 650ms;
-}
-
-.footer-container .content:hover {
-  color: $highlight-color;
+.site-footer {
+  padding: 2rem $gutter;
+  font-size: 0.95rem;
+  text-align: center;
 }

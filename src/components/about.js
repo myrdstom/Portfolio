@@ -1,77 +1,26 @@
 import React from "react"
-import profilePicture from "../assets/images/profilePicture.png"
+import portrait from "../assets/images/portrait.jpg"
+import { technologies } from "../data/technologyStacks"
+import TagList from "./tagList"
 
-const AboutPage = () => {
-  return (
-    <section>
-      <div className="about-container">
-        <div className="profilePicture">
-          <div className="beforeHeading">
-            <h1 className="largeHeading">About</h1>
-            <h1 className="smallHeading">Myself</h1>
-          </div>
-          <div
-            data-aos-delay="1500"
-            data-aos="fade-right"
-            data-aos-once="true"
-            className="profilePicture"
-          >
-            <img src={profilePicture} alt="Logo" className="profile-image" />
-          </div>
-        </div>
-        <div className="details">
-          <div className="heading">
-            <div
-              data-aos-delay="1000"
-              data-aos="fade-right"
-              data-aos-once="true"
-            >
-              <h1 className="largeHeading">About</h1>
-            </div>
-            <div
-              data-aos-delay="1000"
-              data-aos="fade-left"
-              data-aos-once="true"
-            >
-              <h1 className="smallHeading">Myself</h1>
-            </div>
-          </div>
-          <br />
-
-          <div
-            data-aos-delay="1500"
-            data-aos="fade-left"
-            data-aos-once="true"
-            className="content"
-          >
-            {" "}
-            <div className="contentTitle">
-              I'm an engineering powerhouse based in Kampala, Uganda.
-            </div>
-            I enjoy turning complex problems into simple, beautiful and
-            intuitive and performant experiences. Here are a few technologies
-            I've been working with recently
-            <div className="tech">
-              <div>
-                <ul>
-                  <li>TypeScript</li>
-                  <li>React</li>
-                  <li>React-Query</li>
-                </ul>
-              </div>
-              <div>
-                <ul>
-                  <li>Node</li>
-                  <li>Express</li>
-                  <li>Julia</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  )
-}
+const AboutPage = () => (
+  <section className="about" id="About">
+    <img
+      src={portrait}
+      alt="Paul Kayongo, arms folded, wearing glasses and a white shirt"
+      width="897"
+      height="900"
+    />
+    <div>
+      <h2>About me</h2>
+      <p>
+        I'm an engineer based in Kampala, Uganda. I enjoy turning complex
+        problems into simple, beautiful, intuitive and performant experiences.
+      </p>
+      <p>Here are a few technologies I've been working with recently.</p>
+      <TagList label="Technologies" items={technologies} />
+    </div>
+  </section>
+)
 
 export default AboutPage

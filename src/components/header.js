@@ -1,92 +1,28 @@
 import React from "react"
-import AnchorLink from "react-anchor-link-smooth-scroll"
+import ThemeToggle from "./themeToggle"
 
-const Header = () => {
-  const onClick = () => {
-    document.getElementById("cancel").click()
-  }
-  return (
-    <div>
-      <header className="nav" id="Nav">
-        <nav data-aos="fade-right" data-aos-once="true">
-          <ul className="navList">
-            <li>
-              <AnchorLink className="navItem" href="#Summary">
-                About
-              </AnchorLink>
-            </li>
-            <li>
-              <AnchorLink className="navItem" href="#Experience">
-                Experience
-              </AnchorLink>
-            </li>
-            <li>
-              <AnchorLink className="navItem" href="#Work">
-                Work
-              </AnchorLink>
-            </li>
-            <li>
-              <AnchorLink className="navItem" href="#Contact">
-                Contact
-              </AnchorLink>
-            </li>
+const sections = ["Experience", "About", "Work", "Contact"]
+
+const Header = () => (
+  <header className="site-header">
+    <div className="site-header__inner">
+      <a className="site-header__name" href="#Summary">
+        Paul Kayongo
+      </a>
+      <div className="site-header__controls">
+        <nav>
+          <ul className="site-nav">
+            {sections.map((section) => (
+              <li key={section}>
+                <a href={`#${section}`}>{section}</a>
+              </li>
+            ))}
           </ul>
         </nav>
-      </header>
-      <div className="fixed-header">
-        <div className="newSideBar">
-          <input type="checkbox" id="check" />
-          <label htmlFor="check">
-            <span className="test">
-              <i className="fa fa-list-ul" id="btn" />
-            </span>
-            <i className="fa fa-ellipsis-v" id="cancel" />
-          </label>
-          <div className="sidebar">
-            <ul>
-              <li>
-                <AnchorLink
-                  href="#Summary"
-                  className="anchorLink"
-                  onClick={onClick}
-                >
-                  <i className="fa fa-question-circle-o" /> About
-                </AnchorLink>
-              </li>
-              <li>
-                <AnchorLink
-                  href="#Experience"
-                  className="anchorLink"
-                  onClick={onClick}
-                >
-                  <i className="fa fa-sliders" /> Experience
-                </AnchorLink>
-              </li>
-              <li>
-                <AnchorLink
-                  href="#Work"
-                  className="anchorLink"
-                  onClick={onClick}
-                >
-                  <i className="fa fa-database" /> Work
-                </AnchorLink>
-              </li>
-              <li>
-                <AnchorLink
-                  href="#Contact"
-                  className="anchorLink"
-                  onClick={onClick}
-                >
-                  <i className="fa fa-headphones" />
-                  Contact
-                </AnchorLink>
-              </li>
-            </ul>
-          </div>
-        </div>
+        <ThemeToggle />
       </div>
     </div>
-  )
-}
+  </header>
+)
 
 export default Header

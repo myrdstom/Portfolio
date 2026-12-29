@@ -12,11 +12,15 @@ function App() {
   return (
     <>
       <Header />
-      <SummaryPage />
-      <AboutPage />
-      <ExperiencePage />
-      <WorkPage />
-      <ContactPage />
+      <main>
+        <div className="glow">
+          <SummaryPage />
+          <ExperiencePage />
+        </div>
+        <AboutPage />
+        <WorkPage />
+        <ContactPage />
+      </main>
       <Footer />
     </>
   )

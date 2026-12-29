@@ -1,9 +1,12 @@
 @import "base/settings";
+@import "base/themes";
 @import "base/base";
+@import "components/button";
+@import "components/tags";
 @import "components/header";
 @import "components/summary";
+@import "components/experience";
 @import "components/about";
 @import "components/work";
-@import "components/experience";
 @import "components/contact";
 @import "components/footer";

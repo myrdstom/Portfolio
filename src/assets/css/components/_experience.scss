@@ -1,131 +1,170 @@
-/**/
-
-.titleContainer {
-  margin: 0 auto;
-  text-align: center;
-}
-.title {
-  font-size: 1.5rem;
-  color: $small-heading-color;
-  text-transform: uppercase;
-  font-weight: 300;
-  position: relative;
-  margin-bottom: 3rem;
-}
-.title::before,
-.title::after {
-  content: "";
-  position: absolute;
-  bottom: -0.5rem;
-  left: 50%;
-  transform: translateX(-50%);
-  background-color: rgba(255, 255, 255, 0.75);
+@for $i from 1 through length($career-tones) {
+  .tone-#{$i - 1} {
+    --tone: #{nth($career-tones, $i)};
+  }
 }
 
-.title::before {
-  width: 10rem;
-  height: 3px;
-  border-radius: 0.8rem;
-}
-
-.title::after {
-  width: 1.5rem;
-  height: 1.5rem;
-  border-radius: 100%;
-  bottom: -1.2rem;
-}
-
-.jobs-section {
-  padding: 5rem 0;
-  color: $small-heading-color;
-}
-.jobs-center {
-  width: 80vw;
-  margin: 0 auto;
-  max-width: 1170px;
-}
-.btn-container {
-  display: flex;
-  flex-direction: row;
-  justify-content: center;
-  margin-bottom: 4rem;
-}
-
-.job-btn {
-  background: transparent;
-  border-color: transparent;
-  text-transform: capitalize;
-  font-size: 1rem;
-  letter-spacing: 0.2rem;
-  transition: all 0.3s linear;
-  cursor: pointer;
-  padding: 0.25rem 0.5rem;
-  line-height: 1;
-  color: $heading-color;
-}
-
-.job-btn:hover {
-  color: $highlight-color;
-  box-shadow: 0 2px $highlight-color;
-  background: $dark-background;
-}
-.active-btn {
-  color: $highlight-color;
-  box-shadow: 0 2px $highlight-color;
-  background: $dark-background;
-}
-
-.job-info h3 {
-  font-weight: 400;
-}
-.job-info h4 {
-  text-transform: uppercase;
-  display: inline-block;
-  padding: 0.375rem 0.75rem;
-  border-radius: 0.25rem;
-}
-.job-date {
-  letter-spacing: 0.2rem;
-}
-.job-desc {
+.experience {
+  @include page-width;
   display: grid;
-  grid-template-columns: auto 1fr;
-  column-gap: 2rem;
-  align-items: center;
-  margin-bottom: 1.25rem;
+  grid-template-columns: 1.6fr 1fr;
+  align-items: start;
+  padding-top: clamp(3rem, 7vw, 5rem);
+  padding-bottom: clamp(4rem, 9vw, 7rem);
 }
-.job-desc p {
-  margin-bottom: 0;
-  color: $heading-color;
+
+.experience__chart,
+.role {
+  border-radius: $radius-panel;
+  background: $panel;
+  box-shadow: $shadow-panel;
 }
-.job-icon {
-  color: $heading-color;
+
+.experience__chart {
+  padding: clamp(1.25rem, 3vw, 2.5rem);
+  // Room for the details panel, which overlaps this one on wide screens.
+  padding-right: 5rem;
 }
-@media screen and (min-width: 992px) {
-  .jobs-center {
-    width: 90vw;
-    display: grid;
-    grid-template-columns: 200px 1fr;
-    column-gap: 4rem;
-  }
-  .btn-container {
-    flex-direction: column;
-    justify-content: flex-start;
-    border-left: 2px solid $light-background;
-  }
-  .job-btn {
-    margin-bottom: 1rem;
-  }
-  .active-btn {
-    box-shadow: -2px 0 $highlight-color;
-  }
-  .job-btn:hover {
-    box-shadow: -2px 0 $highlight-color;
+
+.experience__chart p {
+  margin-top: 0.5rem;
+}
+
+.career {
+  position: relative;
+  margin-top: 1.75rem;
+}
+
+.career__years {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+
+  span {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    padding-left: 0.4rem;
+    border-left: 1px dashed $line;
+    font-size: 0.8rem;
   }
 }
 
-@media only screen and (max-width: 500px) {
-  .employer {
-    font-size: 0.8rem;
+.career__rows {
+  position: relative;
+  padding-top: 2rem;
+}
+
+.career__row {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 3rem;
+  border: 0;
+  border-radius: 0.75rem;
+  background: none;
+  color: $ink;
+  font: inherit;
+  cursor: pointer;
+
+  &:hover .career__bar,
+  &[aria-pressed="true"] .career__bar {
+    opacity: 1;
+  }
+
+  &[aria-pressed="true"] .career__label {
+    color: var(--tone);
+    font-weight: 800;
+  }
+}
+
+.career__bar {
+  position: absolute;
+  top: 0.6rem;
+  bottom: 0.6rem;
+  border-radius: 0.6rem;
+  background: var(--tone);
+  opacity: 0.35;
+  transform-origin: left;
+  transition: opacity 0.2s;
+  animation: draw-bar 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+}
+
+// Bars draw in the order the jobs happened: oldest (last in the list) first.
+@for $i from 1 through length($career-tones) {
+  .tone-#{$i - 1} .career__bar {
+    animation-delay: (length($career-tones) - $i) * 0.12s;
+  }
+}
+
+@keyframes draw-bar {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+.career__label {
+  position: absolute;
+  top: 0;
+  padding: 0 0.6rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 3rem;
+  white-space: nowrap;
+}
+
+.role {
+  position: relative;
+  min-height: 27rem;
+  margin-top: 4rem;
+  margin-left: -2.5rem;
+  padding: 2rem;
+
+  ul {
+    margin-top: 1.25rem;
+  }
+
+  li {
+    font-size: 1rem;
+    line-height: 1.5;
+
+    & + li {
+      margin-top: 0.8rem;
+    }
+  }
+}
+
+.role__employer {
+  margin-top: 0.4rem;
+  color: var(--tone);
+  font-weight: 700;
+}
+
+@media (max-width: $tablet) {
+  .experience {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .experience__chart {
+    padding-right: clamp(1.25rem, 3vw, 2.5rem);
+  }
+
+  .role {
+    min-height: 0;
+    margin: 1rem 0 0;
+    padding: clamp(1.25rem, 3vw, 2.5rem);
+  }
+}
+
+@media (max-width: $phone) {
+  // Every other year keeps the axis readable on a narrow chart.
+  .career__years span:nth-child(even) {
+    font-size: 0;
+  }
+
+  .career__label {
+    font-size: 0.85rem;
   }
 }
