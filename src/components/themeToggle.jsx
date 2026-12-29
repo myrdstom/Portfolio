@@ -1,4 +1,4 @@
-import React, { useState } from "react"
+import { useState } from "react"
 import { getTheme, setTheme } from "../utils/theme"
 
 const SunIcon = () => (

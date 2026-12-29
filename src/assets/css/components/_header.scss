@@ -1,3 +1,5 @@
+@use "../base/settings" as *;
+
 .site-header {
   position: sticky;
   z-index: 2;

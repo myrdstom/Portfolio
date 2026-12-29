@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="/maskLogo.png" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="theme-color"
+      content="#ffffff"
+      media="(prefers-color-scheme: light)"
+    />
+    <meta
+      name="theme-color"
+      content="#15162a"
+      media="(prefers-color-scheme: dark)"
+    />
+    <!--    Begin Google -->
+    <meta
+      name="description"
+      content="Full stack software engineer based in Kampala, UG specializing in developing high quality applications"
+    />
+    <meta
+      name="keywords"
+      content="Full stack software engineer based in Kampala, UG specializing in developing high quality applications"
+    />
+
+    <meta name="author" content="Paul Kayongo" />
+    <meta name="copyright" content="" />
+    <meta
+      name="application-name"
+      content="Full stack software engineer based in Kampala, UG specializing in developing high quality applications"
+    />
+    <!--    End Google-->
+    <!--    Facebook -->
+    <meta property="og:title" content="Portfolio Site" />
+    <meta
+      property="og:description"
+      content="Full stack software engineer based in Kampala, UG specializing in developing high quality applications"
+    />
+    <meta
+      property="og:image"
+      content="//res.cloudinary.com/dr8lvoqjj/image/upload/v1593971205/widgetdocs/ock2xbspmqc26vto2cb0.png"
+    />
+    <meta property="og:url" content="//www.paulkayongo.com/" />
+    <!--    End Facebook-->
+    <link rel="manifest" href="/manifest.json" />
+    <script>
+      // Use the visitor's saved theme, or follow their device, before first paint.
+      ;(function () {
+        var saved = null
+        try {
+          saved = localStorage.getItem("theme")
+        } catch (error) {}
+        var prefersDark = matchMedia("(prefers-color-scheme: dark)").matches
+        document.documentElement.dataset.theme =
+          saved || (prefersDark ? "dark" : "light")
+      })()
+    </script>
+    <title>Paul Kayongo | Software Engineer</title>
+  </head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/index.jsx"></script>
+  </body>
+</html>

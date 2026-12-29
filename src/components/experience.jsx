@@ -1,4 +1,4 @@
-import React, { useState } from "react"
+import { useState } from "react"
 import employers from "../data/employers"
 import { formatPeriod, getSpan, getTimeline } from "../utils/timeline"
 

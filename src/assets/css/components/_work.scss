@@ -1,3 +1,5 @@
+@use "../base/settings" as *;
+
 .work {
   @include page-width;
   padding-top: clamp(5rem, 11vw, 9rem);

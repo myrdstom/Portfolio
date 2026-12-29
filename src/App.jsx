@@ -1,5 +1,3 @@
-import React from "react"
-
 import Header from "./components/header"
 import SummaryPage from "./components/summary"
 import AboutPage from "./components/about"

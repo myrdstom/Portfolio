@@ -10,4 +10,5 @@ Version one of my portfolio site (WIP)
 
 - git clone `develop` branch
 - cd into the portfolio directory
+- use Node 22.12+ or 24+
 - run `yarn` and `yarn start` to install all packages and run the app.

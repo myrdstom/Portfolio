@@ -1,3 +1,5 @@
+@use "../base/settings" as *;
+
 .contact {
   @include page-width;
   padding-top: clamp(6rem, 12vw, 10rem);
