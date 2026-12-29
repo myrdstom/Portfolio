@@ -1,0 +1,31 @@
+.button {
+  display: inline-block;
+  padding: 0.8rem 1.75rem;
+  border-radius: 99rem;
+  color: $surface;
+  background: $ink;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: $shadow-button;
+  transition: background-color 0.2s;
+
+  &:hover {
+    background: $violet;
+  }
+}
+
+.button--light {
+  color: $ink;
+  background: $panel;
+
+  &:hover {
+    color: $violet;
+    background: $panel;
+  }
+}
+
+@media (max-width: $phone) {
+  .button {
+    padding: 0.75rem 1.25rem;
+  }
+}

@@ -3,50 +3,67 @@
     "id": 0,
     "employer": "Pumas-AI",
     "role": "Product Engineer",
+    "start": "2022-10",
+    "end": null,
     "workDone": [
-      "Led the frontend team rebuilding the Pumas CP reporting and analysis tool from the ground up making significant improvements to code re-usability, testing, and performance.",
-      "Currently working on Lyv, a robust clinical decision support system that leverages individual patient history and targeted medical data for personalized patient care."
-    ],
-    "period": "Jan 2022 - Present"
+      "Leading the technical development of PumasCP's agentic AI system, which runs pharmacometric workflows end to end, through to report generation.",
+      "Led UI design and implementation for AskPumas, a RAG-based AI assistant for pharmacometricians and researchers.",
+      "Built the TLF workflow and data wrangling system in PumasCP, a platform for managing NCA and BE projects."
+    ]
   },
   {
     "id": 1,
-    "employer": "Juniqe",
-    "role": "Full-Stack Engineer",
+    "employer": "Asili Agriculture",
+    "role": "Software Engineer",
+    "start": "2021-07",
+    "end": "2022-11",
     "workDone": [
-      "Implemented multiple AWS lambda functions that powered the highly interactive web applications for Junique’s popular wall-art section and customer service tool",
-      "Heavily involved in the implementation of new features for the react-based customer service tool for Juniqe."
-    ],
-    "period": "Feb 2021 - November 2021"
+      "Worked across the frontend and backend of a digital agriculture platform for managing smallholder farmers, farm records and operational workflows.",
+      "Built backend services for seasonal production planning, loan applications, repayment tracking, farm mapping and crop produce management."
+    ]
   },
   {
     "id": 2,
-    "employer": "Aimform",
-    "role": "Full-Stack Engineer",
+    "employer": "Juniqe",
+    "role": "Software Engineer",
+    "start": "2021-02",
+    "end": "2021-11",
     "workDone": [
-      "Analyzed requirements and designed, developed and implemented software applications for various clientele ranging from simple APIs to data analysis and visualization.",
-      "Discussed project progress with customers, collected feedback on different stages, and directly addressed concerns.",
-      "Performed software testing to uncover bugs and troubleshoot performance issues prior to application launch."
-    ],
-    "period": "Oct 2019 - Jan 2021"
+      "Developed AWS Lambda functions behind the interactive web applications for Juniqe's wall-art section.",
+      "Added new features to Juniqe's React-based customer service tool."
+    ]
   },
   {
     "id": 3,
-    "employer": "Andela",
+    "employer": "Aimform",
     "role": "Software Engineer",
+    "start": "2019-10",
+    "end": "2021-01",
     "workDone": [
-      "Engineered and maintained major features of Andela’s engineer placement process managing app.",
-      "Orchestrated efficient large-scale software deployments, including testing features and correcting code."
-    ],
-    "period": "Nov 2018 - Sept 2019"
+      "Designed, developed and implemented software for a range of clients, from simple APIs to data analysis and visualization.",
+      "Discussed progress with customers, collected feedback at each stage and addressed their concerns directly.",
+      "Tested software to uncover bugs and performance issues before launch."
+    ]
   },
   {
     "id": 4,
+    "employer": "Andela",
+    "role": "Software Engineer",
+    "start": "2018-11",
+    "end": "2019-09",
+    "workDone": [
+      "Engineered and maintained major features of the app that manages Andela's engineer placement process.",
+      "Collaborated with developers across multiple time zones, from requirement gathering to production releases."
+    ]
+  },
+  {
+    "id": 5,
     "employer": "March 5 Design",
     "role": "Software Engineer",
+    "start": "2017-11",
+    "end": "2018-08",
     "workDone": [
-      "Developed and maintained multiple applications for various clients. Worked with core technologies such as Python, Flask, Wordpress, JavaScript, HTML and (S)CSS"
-    ],
-    "period": "Nov 2017 - Aug 2018"
+      "Developed and maintained applications for various clients using Python, Flask, WordPress, JavaScript, HTML and (S)CSS."
+    ]
   }
 ]

@@ -1,0 +1,53 @@
+:root {
+  color-scheme: light;
+
+  --ink: #1e2036;
+  --muted: #5a5d78;
+  --line: #e8e9f3;
+  --surface: #ffffff;
+  --panel: #ffffff;
+  --tag: #f1effc;
+  --header: rgba(255, 255, 255, 0.85);
+
+  --violet: #6a55d8;
+  --sky: #1f70c1;
+  --teal: #0b7f78;
+  --amber: #a85b0a;
+  --pink: #b63d78;
+  --slate: #55607a;
+
+  --glow-violet: rgba(142, 112, 255, 0.5);
+  --glow-teal: rgba(64, 196, 190, 0.5);
+  --glow-sky: rgba(92, 176, 255, 0.28);
+
+  --shadow-panel: 0 2rem 4rem -1.5rem rgba(62, 52, 140, 0.28),
+    0 0.25rem 1rem rgba(62, 52, 140, 0.06);
+  --shadow-button: 0 0.65rem 1.5rem -0.6rem rgba(40, 36, 90, 0.45);
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --ink: #f0f0fa;
+  --muted: #b1b4cf;
+  --line: #3a3d5e;
+  --surface: #15162a;
+  --panel: #20223c;
+  --tag: #2d2d52;
+  --header: rgba(21, 22, 42, 0.85);
+
+  --violet: #ab9dff;
+  --sky: #7db9f5;
+  --teal: #62d0c6;
+  --amber: #ecb56f;
+  --pink: #f19bc1;
+  --slate: #a9b4cc;
+
+  --glow-violet: rgba(122, 92, 240, 0.42);
+  --glow-teal: rgba(36, 160, 156, 0.4);
+  --glow-sky: rgba(60, 120, 210, 0.22);
+
+  --shadow-panel: 0 2rem 4rem -1.5rem rgba(5, 5, 18, 0.75),
+    0 0.25rem 1rem rgba(5, 5, 18, 0.25);
+  --shadow-button: 0 0.65rem 1.5rem -0.6rem rgba(5, 5, 18, 0.8);
+}

@@ -1,10 +1,35 @@
-$font-family-base: "Poppins", Helvetica, sans-serif;
-$background: #2a2a2a;
-$font-family-title: Roboto, Poppins, Nunito Sans, sans-serif;
-$medium-font-size: 14px;
-$dark-grey: #333;
-$highlight-color: #64ffdb;
-$heading-color: #8a8a8a;
-$small-heading-color: #cacaca;
-$light-background: #383838;
-$dark-background: #333232;
+$font-family: "Nunito", "Avenir Next", "Segoe UI", sans-serif;
+
+// Colours change with the theme; their values live in _themes.scss.
+$ink: var(--ink);
+$muted: var(--muted);
+$line: var(--line);
+$surface: var(--surface);
+$panel: var(--panel);
+$violet: var(--violet);
+
+// One colour per employer on the career chart, most recent first.
+$career-tones: var(--violet), var(--sky), var(--teal), var(--amber), var(--pink),
+  var(--slate);
+
+$page-width: 70rem;
+$gutter: 1.5rem;
+$header-height: 4.5rem;
+
+$radius-panel: 1.5rem;
+$radius-image: 1rem;
+
+$shadow-panel: var(--shadow-panel);
+$shadow-button: var(--shadow-button);
+
+$tablet: 900px;
+$phone: 560px;
+
+@mixin page-width {
+  width: 100%;
+  max-width: $page-width + 2 * $gutter;
+  margin-right: auto;
+  margin-left: auto;
+  padding-right: $gutter;
+  padding-left: $gutter;
+}

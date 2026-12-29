@@ -2,19 +2,26 @@
   {
     "id": 1,
     "projectName": "OctoProfile",
+    "description": "A nicer look at your GitHub profile and repos. It includes a summary of your bio, charts of your top languages and most starred repos, and a list of your most popular work.",
     "githubLink": "https://github.com/myrdstom/Octo-Profile",
-    "description": "A nicer look at your GitHub profile and repos.\n<br />\nIt Includes a summary of your bio, data visualizations of your top\nlanguages and most stared repos, and a list of all your most\npopular repos",
     "videoLink": "https://www.loom.com/share/064a7a2dfa15404aaa691a45e1b90b13",
     "applicationLink": "https://trusting-snyder-8aafe8.netlify.app/",
-    "technologies": "TypeScript &nbsp; React.js &nbsp; &nbsp; Github API"
+    "technologies": ["TypeScript", "React", "GitHub API"]
   },
   {
     "id": 2,
     "projectName": "$entesol",
+    "description": "An application that offers several financing solutions to a small group of clients. It's still a work in progress, with significant portions being rewritten.",
     "githubLink": "https://github.com/SenteSol/finance-app",
-    "description": "Is an application that offers multiple  financing solutions to a select few clientele. It's still a work in progress with significant portions being rewritten",
     "videoLink": "https://www.loom.com/share/3f024094d2c24a03a824c4f132ca4b22",
     "applicationLink": "https://quizzical-snyder-adfaf2.netlify.app",
-    "technologies": "React.js &nbsp;&nbsp; Redux &nbsp;&nbsp; Node.js &nbsp;&nbsp; Express &nbsp;&nbsp;\nMongoDB &nbsp;&nbsp; HighCharts"
+    "technologies": [
+      "React",
+      "Redux",
+      "Node",
+      "Express",
+      "MongoDB",
+      "Highcharts"
+    ]
   }
 ]

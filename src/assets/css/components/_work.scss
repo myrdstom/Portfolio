@@ -1,376 +1,70 @@
-/*Begin title*/
+.work {
+  @include page-width;
+  padding-top: clamp(5rem, 11vw, 9rem);
 
-.work-container {
-  margin: 0 auto;
-  text-align: center;
+  article p {
+    margin-top: 0.75rem;
+  }
 }
 
-.title {
-  font-size: 1.5rem;
-  color: $small-heading-color;
-  text-transform: uppercase;
-  font-weight: 300;
-  position: relative;
-  margin-bottom: 2rem;
-  font-family: $font-family-title;
-}
-
-.title::before,
-.title::after {
-  content: "";
-  position: absolute;
-  bottom: -0.5rem;
-  left: 50%;
-  transform: translateX(-50%);
-  background-color: rgba(255, 255, 255, 0.75);
-}
-
-.title::before {
-  width: 10rem;
-  height: 3px;
-  border-radius: 0.8rem;
-}
-
-.title::after {
-  width: 1.5rem;
-  height: 1.5rem;
-  border-radius: 100%;
-  bottom: -1.2rem;
-}
-
-/* End Title */
-
-/* Begin Featured Projects */
-
-.work-container .content span {
-  margin-top: 12rem;
-}
-.featuredProjects {
-  margin: 0 15rem;
-}
-.featuredProject {
-  display: flex;
+.featured-project {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  grid-gap: clamp(2rem, 5vw, 4rem);
   align-items: center;
-  justify-content: center;
+  margin-top: clamp(2.5rem, 7vw, 6rem);
+
+  img {
+    border-radius: $radius-image;
+    box-shadow: $shadow-panel;
+  }
+
+  h2 + & {
+    margin-top: clamp(1.5rem, 4vw, 3rem);
+  }
+
+  h3 {
+    font-size: 2rem;
+  }
 }
 
-.portfolioImage {
-  flex: 1;
-  margin-top: 2rem;
-  margin-right: 2rem;
-  margin-bottom: 1rem;
-}
-
-.content {
-  flex: 1;
-}
-
-.content p {
-  color: $heading-color;
-}
-
-.content:last-child {
-  margin-right: 4rem;
-}
-
-.portfolioImage:last-child {
-  margin-left: 5rem;
-  margin-right: 0;
-  margin-bottom: 5rem;
-}
-
-.project-image {
-  width: 500px;
-  height: 300px;
-  filter: grayscale(100%);
-  transition: 0.5s;
-}
-.project-image:hover {
-  filter: grayscale(0%);
-}
-
-.work-container .portfolioImage:last-child {
-  margin-left: 5rem;
-  margin-right: 0;
-  margin-bottom: 5rem;
-}
-
-.refactoredImage {
-  display: none;
-}
-
-.work-container .image {
-  margin-top: 20%;
-  height: 300px;
-  width: 500px;
-  filter: grayscale(100%);
-
-  transition: 0.5s;
-}
-
-.work-container .image:hover {
-  filter: grayscale(0%);
-}
-
-.firstSmallHeading {
-  margin-top: 5rem;
-  text-align: right;
-}
-
-.smallHeading {
-  font-size: 1rem;
-  font-family: $font-family-title;
-  color: $highlight-color;
-}
-
-.largeHeading {
-  font-size: 2rem;
-  color: $small-heading-color;
-}
-
-.featuredProject p {
-  padding: 2rem;
-  background-color: $light-background;
-  margin-bottom: 2rem;
-}
-
-.firstProject {
+.project-links {
   display: flex;
-  align-items: flex-end;
-  justify-content: flex-end;
-  color: $heading-color;
-  font-family: Roboto, sans-serif;
-  margin-bottom: 2rem;
+  flex-wrap: wrap;
+  margin: 1rem -0.75rem 0;
+
+  a {
+    padding: 0.35rem 0.75rem;
+    color: $violet;
+    font-weight: 700;
+    text-underline-offset: 0.25em;
+
+    &:hover {
+      color: $ink;
+    }
+  }
 }
 
-.secondProject {
-  display: flex;
-  align-items: flex-start;
-  justify-content: flex-start;
-  color: $heading-color;
-  font-family: Roboto, sans-serif;
-  margin-bottom: 2rem;
-}
-
-.firstProjectLinks {
-  display: flex;
-  align-items: flex-end;
-  justify-content: flex-end;
-}
-
-.secondProjectLinks {
-  display: flex;
-  align-items: flex-start;
-  justify-content: flex-start;
-}
-
-/* End Featured Projects*/
-
-/* Begin Other work */
-.otherProjects {
-  min-height: 300px;
-  margin: 5rem 10rem;
+.other-projects {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
-  grid-gap: 2rem;
+  grid-template-columns: repeat(3, 1fr);
+  grid-gap: 3rem;
+  margin-top: clamp(4rem, 8vw, 6rem);
 }
 
-.otherProject {
-  background-color: $light-background;
-  padding: 10px;
-}
+@media (min-width: $tablet + 1px) {
+  .featured-project:nth-of-type(even) {
+    grid-template-columns: 1fr 1.5fr;
 
-.otherProjectTitle {
-  color: $small-heading-color;
-  padding-left: 2rem;
-}
-
-.otherProjectContent {
-  color: $heading-color;
-  margin: 2.5rem 0 2rem 0;
-  font-size: 1rem;
-  padding: 0 2rem;
-}
-
-.svg {
-  height: 0.5rem;
-  width: 0.5rem;
-  padding-left: 2rem;
-  margin-top: -0.1rem;
-  color: $highlight-color;
-  margin-bottom: 2rem;
-}
-
-.otherProjectLinks {
-  display: grid;
-  grid-template-columns: 80% 20%;
-  margin-bottom: 1rem;
-  margin-top: 1rem;
-}
-
-.projectTech {
-  display: flex;
-  align-items: flex-start;
-  justify-content: flex-start;
-  color: $heading-color;
-  font-family: Roboto, sans-serif;
-  margin-bottom: 1rem;
-  font-size: 0.8rem;
-  padding: 0 2rem;
-  line-height: 2rem;
-}
-
-.pizzaforte {
-  text-decoration: none;
-  color: $highlight-color;
-}
-
-/* End Other work*/
-
-@media only screen and (max-width: 900px) {
-  .work-section {
-    margin-right: 3rem;
-  }
-
-  //Featured projects
-
-  .work-container .portfolioImage {
-    margin-right: 1rem;
-  }
-
-  .featuredProjects {
-    margin: -8rem 0 -7rem 0;
-  }
-
-  .image {
-    display: none;
-  }
-
-  .featuredProject {
-    display: inherit;
-    margin: 0 2rem;
-  }
-
-  .featuredProject:last-child {
-    margin-bottom: 0;
-  }
-
-  .content:last-child {
-    margin-right: 0;
-  }
-  .listicle-project-image {
-    width: 98%;
-    height: 265px;
-    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
-      url(../../images/SenteSol.png);
-    background-size: cover;
-    z-index: -1;
-  }
-
-  .octo-project-image {
-    width: 98%;
-    height: 265px;
-    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
-      url(../../images/octoProfile.png);
-    background-size: cover;
-    z-index: -1;
-  }
-  .largeHeading {
-    text-align: left;
-  }
-  .smallHeading {
-    text-align: left;
-  }
-
-  .refactoredImage {
-    display: block;
-    height: 10px;
-    width: 100%;
-    transition: 0.5s;
-    margin: 0 auto;
-  }
-
-  .portfolioImage {
-    width: 100%;
-    height: 125px;
-  }
-
-  .work-container .portfolioImage:last-child {
-    margin-left: 0;
-  }
-
-  .work-container .image {
-    display: none;
-  }
-
-  .firstProjectLinks {
-    margin-top: 15%;
-    margin-right: 4%;
-  }
-
-  .secondProjectLinks {
-    align-items: flex-end;
-    justify-content: flex-end;
-    margin-top: 15%;
-    margin-right: 4%;
-  }
-
-  .content p {
-    margin-top: -9rem;
-    margin-right: 1rem;
-    background: none;
-  }
-
-  .firstProject {
-    justify-content: flex-start;
-    margin: 15% 2rem 3rem;
-  }
-
-  .secondProject {
-    margin: 15% 2rem 3rem;
-  }
-
-  // Other projects
-
-  .otherProjects {
-    margin: 0 5%;
-
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
-    grid-gap: 2rem;
+    img {
+      order: 1;
+    }
   }
 }
 
-@media only screen and (max-width: 768px) {
-  .firstProject {
-    //margin-top: 18%;
-  }
-
-  .secondProject {
-    //margin-top: 18%;
-  }
-}
-
-@media only screen and (max-width: 500px) {
-  .featuredProject p {
-    padding: 2rem 0 2rem 2rem;
-  }
-
-  .firstProject {
-    margin-top: 1rem;
-  }
-
-  .secondProject {
-    margin-top: 0;
-    margin-right: -2rem;
-  }
-
-  .firstProjectLinks {
-    margin-top: 15%;
-    margin-bottom: 5%;
-  }
-
-  .secondProjectLinks {
-    margin-top: 15%;
+@media (max-width: $tablet) {
+  .featured-project,
+  .other-projects {
+    grid-template-columns: minmax(0, 1fr);
   }
 }

@@ -1,24 +1,21 @@
-import React, { useEffect } from "react"
-import Aos from "aos"
-import "aos/dist/aos.css"
+import React from "react"
 
-const SummaryPage = () => {
-  useEffect(() => {
-    Aos.init({ duration: 2000 })
-  }, [])
-  return (
-    <section className="summary-container" id="Summary">
-      <div data-aos-delay="500" data-aos="fade-right" data-aos-once="true">
-        <h1>Hi</h1>
-      </div>
-      <div data-aos-delay="500" data-aos="fade-left" data-aos-once="true">
-        <h2>I'm Paul</h2>
-      </div>
-      <div data-aos-delay="500" data-aos="fade-right" data-aos-once="true">
-        <div>I create awesome experiences for the web</div>
-      </div>
-    </section>
-  )
-}
+const SummaryPage = () => (
+  <section className="summary" id="Summary">
+    <h1>I make complex tools feel simple</h1>
+    <p>
+      Hi, I'm Paul, a product engineer in Kampala, Uganda. I'm currently
+      building AI tools for pharmacometricians at Pumas-AI.
+    </p>
+    <div className="summary__actions">
+      <a className="button" href="#Work">
+        See my work
+      </a>
+      <a className="button button--light" href="#Contact">
+        Get in touch
+      </a>
+    </div>
+  </section>
+)
 
 export default SummaryPage
