@@ -1,4 +1,3 @@
-import React from "react"
 import octoProfilePreview from "../assets/images/octoprofile-preview.jpg"
 import sentesolPreview from "../assets/images/sentesol-preview.jpg"
 import additionalProjects from "../data/additionalProjects"

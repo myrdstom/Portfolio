@@ -1,5 +1,3 @@
-import React from "react"
-
 const SummaryPage = () => (
   <section className="summary" id="Summary">
     <h1>I make complex tools feel simple</h1>

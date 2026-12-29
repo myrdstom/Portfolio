@@ -1,3 +1,5 @@
+@use "../base/settings" as *;
+
 .site-footer {
   padding: 2rem $gutter;
   font-size: 0.95rem;

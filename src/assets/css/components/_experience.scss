@@ -1,6 +1,9 @@
-@for $i from 1 through length($career-tones) {
+@use "sass:list";
+@use "../base/settings" as *;
+
+@for $i from 1 through list.length($career-tones) {
   .tone-#{$i - 1} {
-    --tone: #{nth($career-tones, $i)};
+    --tone: #{list.nth($career-tones, $i)};
   }
 }
 
@@ -93,9 +96,9 @@
 }
 
 // Bars draw in the order the jobs happened: oldest (last in the list) first.
-@for $i from 1 through length($career-tones) {
+@for $i from 1 through list.length($career-tones) {
   .tone-#{$i - 1} .career__bar {
-    animation-delay: (length($career-tones) - $i) * 0.12s;
+    animation-delay: (list.length($career-tones) - $i) * 0.12s;
   }
 }
 

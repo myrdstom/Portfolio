@@ -1,4 +1,4 @@
-// The first theme is chosen by a script in public/index.html, before the page
+// The first theme is chosen by a script in index.html, before the page
 // is painted, so visitors never see a flash of the wrong one.
 const STORAGE_KEY = "theme"
 
@@ -9,7 +9,7 @@ export const setTheme = (theme) => {
   document.documentElement.dataset.theme = theme
   try {
     localStorage.setItem(STORAGE_KEY, theme)
-  } catch (error) {
+  } catch {
     // Storage can be blocked; the theme then lasts until the page is closed.
   }
 }

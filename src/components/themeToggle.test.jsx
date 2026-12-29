@@ -1,4 +1,3 @@
-import React from "react"
 import { render, fireEvent } from "@testing-library/react"
 import ThemeToggle from "./themeToggle"
 
@@ -9,7 +8,7 @@ beforeEach(() => {
   delete root.dataset.theme
 })
 
-afterEach(() => jest.restoreAllMocks())
+afterEach(() => vi.restoreAllMocks())
 
 test("starts from the theme already applied to the page", () => {
   root.dataset.theme = "dark"
@@ -39,7 +38,7 @@ test("does not save a choice the visitor has not made", () => {
 })
 
 test("still switches when the browser blocks storage", () => {
-  jest.spyOn(Storage.prototype, "setItem").mockImplementation(() => {
+  vi.spyOn(Storage.prototype, "setItem").mockImplementation(() => {
     throw new Error("blocked")
   })
   const { getByRole } = render(<ThemeToggle />)

@@ -1,4 +1,3 @@
-import React from "react"
 import Resume from "../assets/docs/Resume.pdf"
 import { email, github, linkedin } from "../data/contactLinks"
 import ExternalLink from "./externalLink"
