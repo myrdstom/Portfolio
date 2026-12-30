@@ -35,15 +35,13 @@ test("choosing an employer on the chart shows that role", () => {
 const findProject = ({ getByText }, { projectName }) =>
   within(getByText(projectName).closest("article"))
 
-test("links to the code of every project that shares it", () => {
+test("links to the code of every project", () => {
   const page = render(<App />)
 
-  ;[...featuredProjects, ...additionalProjects]
-    .filter(({ githubLink }) => githubLink)
-    .forEach((project) => {
-      const link = findProject(page, project).getByText("View code")
-      expect(link.closest("a")).toHaveAttribute("href", project.githubLink)
-    })
+  ;[...featuredProjects, ...additionalProjects].forEach((project) => {
+    const link = findProject(page, project).getByText("View code")
+    expect(link.closest("a")).toHaveAttribute("href", project.githubLink)
+  })
 })
 
 test("features Siftara first, then $entesol, then OctoProfile", () => {
@@ -75,14 +73,6 @@ test("explains that Siftara keeps messages private and will grow", () => {
   expect(description).toHaveTextContent(/on your own computer/)
   expect(description).toHaveTextContent(/Sunbird AI/)
   expect(description).toHaveTextContent(/beyond WhatsApp/)
-})
-
-test("presents Siftara without links, as its code is private", () => {
-  const page = render(<App />)
-  const siftara = findProject(page, { projectName: "Siftara" })
-
-  expect(siftara.getByText(/WhatsApp/)).toBeInTheDocument()
-  expect(siftara.queryAllByRole("link")).toHaveLength(0)
 })
 
 test("offers email, LinkedIn, GitHub and the résumé as ways to get in touch", () => {
