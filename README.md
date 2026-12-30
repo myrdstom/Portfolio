@@ -12,3 +12,7 @@ Version one of my portfolio site (WIP)
 - cd into the portfolio directory
 - use Node 22.12+ or 24+
 - run `yarn` and `yarn start` to install all packages and run the app.
+
+## Releasing
+
+Pull requests collect in `develop` without changing the live site. To publish them all at once, open **Actions > Release** on GitHub, choose **Run workflow** and keep the branch set to `develop`. It runs the checks, moves `main` up to `develop` and lists what went out. Netlify then publishes `main`.
