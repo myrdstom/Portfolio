@@ -55,6 +55,17 @@ test("shows a screenshot for every featured project", () => {
   })
 })
 
+test("explains that Siftara keeps messages private and will grow", () => {
+  const page = render(<App />)
+  const siftara = findProject(page, { projectName: "Siftara" })
+  const description = siftara.getByText(/WhatsApp/)
+
+  expect(description).toHaveTextContent(/privacy/i)
+  expect(description).toHaveTextContent(/on your own computer/)
+  expect(description).toHaveTextContent(/Sunbird AI/)
+  expect(description).toHaveTextContent(/beyond WhatsApp/)
+})
+
 test("presents Siftara without links, as its code is private", () => {
   const page = render(<App />)
   const siftara = findProject(page, { projectName: "Siftara" })
