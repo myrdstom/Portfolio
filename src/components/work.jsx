@@ -19,8 +19,6 @@ const ProjectLinks = ({ project }) => {
     { label: "View code", href: project.githubLink },
   ].filter(({ href }) => href)
 
-  if (links.length === 0) return null
-
   return (
     <div className="project-links">
       {links.map(({ label, href }) => (

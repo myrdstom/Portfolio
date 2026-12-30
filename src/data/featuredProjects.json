@@ -3,6 +3,7 @@
     "id": 3,
     "projectName": "Siftara",
     "description": "WhatsApp has too much noise. Siftara is a simpler Mac inbox that picks out the messages that matter to you. Privacy inspired it: many AI assistants send your data to models in the cloud, while Siftara sorts your messages on your own computer, using Ollama and Sunflower, an open model from Uganda's Sunbird AI. It's in early development, and I plan to expand it beyond WhatsApp.",
+    "githubLink": "https://github.com/siftara-io/siftara",
     "technologies": [
       "TypeScript",
       "React",
