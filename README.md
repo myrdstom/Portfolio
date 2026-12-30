@@ -15,4 +15,4 @@ Version one of my portfolio site (WIP)
 
 ## Releasing
 
-Pull requests collect in `develop` without changing the live site. To publish them all at once, open **Actions > Release** on GitHub, choose **Run workflow** and keep the branch set to `develop`. It runs the checks, moves `main` up to `develop` and lists what went out. Netlify then publishes `main`.
+Pull requests collect in `develop` without changing the live site. To publish them all at once, open **Actions > Release** on GitHub, choose **Run workflow** and keep the branch set to `develop`. Pick patch for fixes, minor for new features, or major for big or breaking changes; the first release is `v1.0.0`. It runs the checks, moves `main` up to `develop` and lists what went out. Netlify then publishes `main`.

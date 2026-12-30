@@ -4,6 +4,12 @@ name: Release
 # publishes main.
 on:
   workflow_dispatch:
+    inputs:
+      type:
+        description: "Patch for fixes, minor for new features, major for big or breaking changes"
+        type: choice
+        options: [patch, minor, major]
+        default: patch
 
 permissions:
   contents: read
@@ -14,20 +20,7 @@ concurrency:
 jobs:
   check:
     if: github.ref == 'refs/heads/develop'
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    steps:
-      - uses: actions/checkout@v7
-        with:
-          persist-credentials: false
-      - uses: actions/setup-node@v7
-        with:
-          node-version: 24
-      - run: npm install --no-audit --no-fund
-      - run: npx prettier --check .
-      - run: npm run lint
-      - run: npx vitest run
-      - run: npm run build
+    uses: ./.github/workflows/ci.yml
 
   release:
     needs: check
@@ -41,10 +34,26 @@ jobs:
           fetch-depth: 0
       - name: Stop if there is nothing new
         run: |
-          if [ "$(git rev-parse --verify --quiet origin/main)" = "$GITHUB_SHA" ]; then
-            echo "::error::main already has everything in develop."
+          if [ -n "$(git tag --points-at "$GITHUB_SHA" --list 'v*')" ]; then
+            echo "::error::Everything in develop has already been released."
             exit 1
           fi
+      # Counts on from the highest version so far. The first release is v1.0.0.
+      - name: Work out the version
+        env:
+          TYPE: ${{ inputs.type }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tags=$(gh api --paginate "repos/$GITHUB_REPOSITORY/tags" --jq '.[].name')
+          latest=$(grep -E '^v[0-9]+\.[0-9]+\.[0-9]+$' <<< "$tags" | sort -V | tail -n 1 || true)
+          IFS=. read -r major minor patch <<< "${latest#v}"
+          case "${latest:+$TYPE}" in
+            major) version="v$((major + 1)).0.0" ;;
+            minor) version="v$major.$((minor + 1)).0" ;;
+            patch) version="v$major.$minor.$((patch + 1))" ;;
+            *) version="v1.0.0" ;;
+          esac
+          echo "VERSION=$version" >> "$GITHUB_ENV"
       # Not forced, so this fails if main has commits that develop lacks.
       - name: Move main up to develop
         run: git push origin "$GITHUB_SHA:refs/heads/main"
@@ -52,5 +61,4 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "release-$(date -u +%Y-%m-%d)-$GITHUB_RUN_NUMBER" \
-            --target "$GITHUB_SHA" --generate-notes
+          gh release create "$VERSION" --target "$GITHUB_SHA" --generate-notes
