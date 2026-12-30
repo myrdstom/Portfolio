@@ -1,5 +1,11 @@
 [
   {
+    "id": 3,
+    "projectName": "Siftara",
+    "description": "WhatsApp has too much noise. Siftara is a simpler Mac inbox that picks out the messages that matter to you and leaves the rest for later. An AI model does the sorting on your own computer. It's in early development.",
+    "technologies": ["TypeScript", "React", "Electron", "SQLite", "Ollama"]
+  },
+  {
     "id": 1,
     "projectName": "OctoProfile",
     "description": "A nicer look at your GitHub profile and repos. It includes a summary of your bio, charts of your top languages and most starred repos, and a list of your most popular work.",
