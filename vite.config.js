@@ -9,5 +9,11 @@ export default defineConfig({
     environment: "jsdom",
     globals: true,
     setupFiles: "./src/setupTests.js",
+    coverage: {
+      include: ["src/**/*.{js,jsx}"],
+      exclude: ["src/**/*.test.{js,jsx}", "src/index.jsx", "src/setupTests.js"],
+      reporter: ["text-summary"],
+      thresholds: { 100: true },
+    },
   },
 })
