@@ -46,6 +46,17 @@ test("links to the code of every project that shares it", () => {
     })
 })
 
+test("features Siftara first, then $entesol, then OctoProfile", () => {
+  const { container } = render(<App />)
+  const names = [...container.querySelectorAll(".featured-project h3")]
+
+  expect(names.map(({ textContent }) => textContent)).toEqual([
+    "Siftara",
+    "$entesol",
+    "OctoProfile",
+  ])
+})
+
 test("shows a screenshot for every featured project", () => {
   const page = render(<App />)
 
