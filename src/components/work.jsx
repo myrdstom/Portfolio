@@ -1,11 +1,13 @@
 import octoProfilePreview from "../assets/images/octoprofile-preview.jpg"
 import sentesolPreview from "../assets/images/sentesol-preview.jpg"
+import siftaraPreview from "../assets/images/siftara-preview.jpg"
 import additionalProjects from "../data/additionalProjects"
 import featuredProjects from "../data/featuredProjects"
 import ExternalLink from "./externalLink"
 import TagList from "./tagList"
 
 const previews = {
+  Siftara: siftaraPreview,
   OctoProfile: octoProfilePreview,
   $entesol: sentesolPreview,
 }
@@ -16,6 +18,8 @@ const ProjectLinks = ({ project }) => {
     { label: "Watch demo", href: project.videoLink },
     { label: "View code", href: project.githubLink },
   ].filter(({ href }) => href)
+
+  if (links.length === 0) return null
 
   return (
     <div className="project-links">

@@ -32,16 +32,35 @@ test("choosing an employer on the chart shows that role", () => {
   expect(getByTestId("role-details")).toHaveTextContent("Nov 2018 to Sep 2019")
 })
 
-test("lists every project with a link to its code", () => {
-  const { getByText } = render(<App />)
+const findProject = ({ getByText }, { projectName }) =>
+  within(getByText(projectName).closest("article"))
 
-  ;[...featuredProjects, ...additionalProjects].forEach((project) => {
-    const article = getByText(project.projectName).closest("article")
-    expect(within(article).getByText("View code").closest("a")).toHaveAttribute(
-      "href",
-      project.githubLink
-    )
+test("links to the code of every project that shares it", () => {
+  const page = render(<App />)
+
+  ;[...featuredProjects, ...additionalProjects]
+    .filter(({ githubLink }) => githubLink)
+    .forEach((project) => {
+      const link = findProject(page, project).getByText("View code")
+      expect(link.closest("a")).toHaveAttribute("href", project.githubLink)
+    })
+})
+
+test("shows a screenshot for every featured project", () => {
+  const page = render(<App />)
+
+  featuredProjects.forEach((project) => {
+    const image = findProject(page, project).getByRole("img")
+    expect(image).toHaveAttribute("src")
   })
+})
+
+test("presents Siftara without links, as its code is private", () => {
+  const page = render(<App />)
+  const siftara = findProject(page, { projectName: "Siftara" })
+
+  expect(siftara.getByText(/WhatsApp/)).toBeInTheDocument()
+  expect(siftara.queryAllByRole("link")).toHaveLength(0)
 })
 
 test("offers email, LinkedIn, GitHub and the résumé as ways to get in touch", () => {
