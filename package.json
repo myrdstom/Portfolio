@@ -11,8 +11,10 @@
     "build": "vite build",
     "preview": "vite preview",
     "test": "vitest",
+    "test:coverage": "vitest run --coverage",
     "lint": "eslint .",
-    "format": "prettier --write ."
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
   },
   "dependencies": {
     "react": "19.3.1",
@@ -24,6 +26,7 @@
     "@testing-library/jest-dom": "8.0.0",
     "@testing-library/react": "16.3.3",
     "@vitejs/plugin-react": "6.4.0",
+    "@vitest/coverage-v8": "5.1.2",
     "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
     "globals": "17.15.1",
