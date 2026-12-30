@@ -6,15 +6,6 @@
     "technologies": ["TypeScript", "React", "Electron", "SQLite", "Ollama"]
   },
   {
-    "id": 1,
-    "projectName": "OctoProfile",
-    "description": "A nicer look at your GitHub profile and repos. It includes a summary of your bio, charts of your top languages and most starred repos, and a list of your most popular work.",
-    "githubLink": "https://github.com/myrdstom/Octo-Profile",
-    "videoLink": "https://www.loom.com/share/064a7a2dfa15404aaa691a45e1b90b13",
-    "applicationLink": "https://trusting-snyder-8aafe8.netlify.app/",
-    "technologies": ["TypeScript", "React", "GitHub API"]
-  },
-  {
     "id": 2,
     "projectName": "$entesol",
     "description": "An application that offers several financing solutions to a small group of clients. It's still a work in progress, with significant portions being rewritten.",
@@ -29,5 +20,14 @@
       "MongoDB",
       "Highcharts"
     ]
+  },
+  {
+    "id": 1,
+    "projectName": "OctoProfile",
+    "description": "A nicer look at your GitHub profile and repos. It includes a summary of your bio, charts of your top languages and most starred repos, and a list of your most popular work.",
+    "githubLink": "https://github.com/myrdstom/Octo-Profile",
+    "videoLink": "https://www.loom.com/share/064a7a2dfa15404aaa691a45e1b90b13",
+    "applicationLink": "https://trusting-snyder-8aafe8.netlify.app/",
+    "technologies": ["TypeScript", "React", "GitHub API"]
   }
 ]
