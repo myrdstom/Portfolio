@@ -34,6 +34,7 @@ const ProjectLinks = ({ project }) => {
 const ProjectSummary = ({ project }) => (
   <div>
     <h3>{project.projectName}</h3>
+    <p className="project-tagline">{project.tagline}</p>
     <p>{project.description}</p>
     <TagList
       label={`${project.projectName} technologies`}
@@ -44,8 +45,8 @@ const ProjectSummary = ({ project }) => (
 )
 
 const WorkPage = () => (
-  <section className="work" id="Work">
-    <h2>Some things I've built</h2>
+  <section className="work" id="Projects">
+    <h2>Selected projects</h2>
     {featuredProjects.map((project) => (
       <article key={project.id} className="featured-project">
         <img

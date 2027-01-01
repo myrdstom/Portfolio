@@ -2,22 +2,25 @@
   {
     "id": 1,
     "projectName": "Listicle",
-    "description": "Brings bloggers together under one roof. From technology to relationships, climate change to business, writers around the world can share their articles and reviews.",
+    "tagline": "Community publishing platform",
+    "description": "A publishing platform where writers create and share articles and reviews on subjects including technology, business and the environment.",
     "githubLink": "https://github.com/myrdstom/listicle-react",
     "videoLink": "https://www.loom.com/share/9487cc3ce9e049cdba50c8cd21ed86d4",
-    "technologies": ["React", "Redux", "Express", "Node"]
+    "technologies": ["React", "Redux", "Express", "Node.js"]
   },
   {
     "id": 2,
     "projectName": "Pizzaforte",
-    "description": "A simple Chrome extension that tracks a user's actions on pizzaforte.hu as they place orders.",
+    "tagline": "User interaction analytics",
+    "description": "A Chrome extension that records how people move through an online food order, to help analyse customer behaviour and ordering patterns.",
     "githubLink": "https://github.com/myrdstom/pizzaforteChromeExtension",
     "technologies": ["JavaScript", "Chrome extension"]
   },
   {
     "id": 3,
     "projectName": "Store Manager",
-    "description": "A web application that helps store owners manage sales and product inventory records.",
+    "tagline": "Inventory and sales management",
+    "description": "A web application that helps retailers manage inventory, maintain product records and track sales.",
     "githubLink": "https://github.com/myrdstom/store-manager",
     "technologies": ["Python", "Flask", "Flask-RESTful", "SQL"]
   }

@@ -1,6 +1,7 @@
+import ClassicSiteLink from "./classicSiteLink"
 import ThemeToggle from "./themeToggle"
 
-const sections = ["Experience", "About", "Work", "Contact"]
+const sections = ["Experience", "About", "Projects", "Contact"]
 
 const Header = () => (
   <header className="site-header">
@@ -18,7 +19,10 @@ const Header = () => (
             ))}
           </ul>
         </nav>
-        <ThemeToggle />
+        <div className="site-header__icons">
+          <ClassicSiteLink />
+          <ThemeToggle />
+        </div>
       </div>
     </div>
   </header>

@@ -25,7 +25,7 @@ const ThemeToggle = () => {
   return (
     <button
       type="button"
-      className="theme-toggle"
+      className="icon-button"
       aria-label="Dark mode"
       aria-pressed={isDark}
       onClick={toggle}

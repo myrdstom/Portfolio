@@ -7,6 +7,12 @@
   article p {
     margin-top: 0.75rem;
   }
+
+  article .project-tagline {
+    margin-top: 0.35rem;
+    color: $ink;
+    font-weight: 600;
+  }
 }
 
 .featured-project {

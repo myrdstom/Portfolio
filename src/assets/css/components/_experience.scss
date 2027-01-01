@@ -10,8 +10,7 @@
 .experience {
   @include page-width;
   display: grid;
-  grid-template-columns: 1.6fr 1fr;
-  align-items: start;
+  grid-template-columns: 1.35fr 1fr;
   padding-top: clamp(3rem, 7vw, 5rem);
   padding-bottom: clamp(4rem, 9vw, 7rem);
 }
@@ -27,10 +26,6 @@
   padding: clamp(1.25rem, 3vw, 2.5rem);
   // Room for the details panel, which overlaps this one on wide screens.
   padding-right: 5rem;
-}
-
-.experience__chart p {
-  margin-top: 0.5rem;
 }
 
 .career {
@@ -120,8 +115,10 @@
 
 .role {
   position: relative;
-  min-height: 27rem;
+  // Fits the longest role on wide screens, so choosing another moves nothing.
+  min-height: 35rem;
   margin-top: 4rem;
+  margin-bottom: 1rem;
   margin-left: -2.5rem;
   padding: 2rem;
 
@@ -143,6 +140,28 @@
   margin-top: 0.4rem;
   color: var(--tone);
   font-weight: 700;
+}
+
+// The chart stretches to match the details panel, sharing the space by row.
+@media (min-width: $tablet + 1px) {
+  .experience__chart,
+  .career__rows {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .career,
+  .career__rows {
+    flex: 1;
+  }
+
+  .career {
+    display: flex;
+  }
+
+  .career__rows {
+    justify-content: space-around;
+  }
 }
 
 @media (max-width: $tablet) {

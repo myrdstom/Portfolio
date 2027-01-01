@@ -1,11 +1,13 @@
-import Resume from "../assets/docs/Resume.pdf"
 import { email, github, linkedin } from "../data/contactLinks"
 import ExternalLink from "./externalLink"
 
 const ContactPage = () => (
   <section className="contact" id="Contact">
-    <h2>Get in touch</h2>
-    <p>Have an opportunity you would love to discuss?</p>
+    <h2>Let's get in touch</h2>
+    <p>
+      I'm open to engineering roles, technical consulting and collaborations. If
+      you're working on something interesting, I'd love to hear from you.
+    </p>
     <a className="button" href={`mailto:${email}`}>
       Email me
     </a>
@@ -17,7 +19,7 @@ const ContactPage = () => (
         <ExternalLink href={github}>GitHub</ExternalLink>
       </li>
       <li>
-        <a href={Resume} download="Paul-Kayongo-Resume.pdf">
+        <a href="/Resume.pdf" download="Paul-Kayongo-Resume.pdf">
           Download résumé
         </a>
       </li>
