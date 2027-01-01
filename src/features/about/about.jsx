@@ -1,7 +1,7 @@
-import portrait from "../assets/images/portrait.jpg"
-import { expertise } from "../data/technologyStacks"
+import portrait from "../../assets/images/portrait.jpg"
+import { expertise } from "./technologyStacks"
 
-const AboutPage = () => (
+const About = () => (
   <section className="about" id="About">
     <img
       src={portrait}
@@ -43,4 +43,4 @@ const AboutPage = () => (
   </section>
 )
 
-export default AboutPage
+export default About

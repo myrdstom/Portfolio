@@ -1,10 +1,10 @@
 import { existsSync } from "node:fs"
 import { render, fireEvent, within } from "@testing-library/react"
 import App from "./App"
-import employers from "./data/employers"
-import featuredProjects from "./data/featuredProjects"
-import additionalProjects from "./data/additionalProjects"
-import { expertise } from "./data/technologyStacks"
+import employers from "./features/experience/employers"
+import featuredProjects from "./features/work/featuredProjects"
+import additionalProjects from "./features/work/additionalProjects"
+import { expertise } from "./features/about/technologyStacks"
 
 test("every navigation link points at a section on the page", () => {
   const { getByRole, container } = render(<App />)

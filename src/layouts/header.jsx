@@ -1,5 +1,5 @@
-import ClassicSiteLink from "./classicSiteLink"
-import ThemeToggle from "./themeToggle"
+import ClassicSiteLink from "../components/classicSiteLink"
+import ThemeToggle from "../components/themeToggle/themeToggle"
 
 const sections = ["Experience", "About", "Projects", "Contact"]
 

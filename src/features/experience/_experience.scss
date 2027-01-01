@@ -1,5 +1,5 @@
 @use "sass:list";
-@use "../base/settings" as *;
+@use "../../styles/theme/settings" as *;
 
 @for $i from 1 through list.length($career-tones) {
   .tone-#{$i - 1} {
