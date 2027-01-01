@@ -1,4 +1,4 @@
-const SummaryPage = () => (
+const Summary = () => (
   <section className="summary" id="Summary">
     <h1>I build software that simplifies complexity</h1>
     <p>
@@ -18,4 +18,4 @@ const SummaryPage = () => (
   </section>
 )
 
-export default SummaryPage
+export default Summary

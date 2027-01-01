@@ -1,7 +1,7 @@
-import { email, github, linkedin } from "../data/contactLinks"
-import ExternalLink from "./externalLink"
+import { email, github, linkedin } from "./contactLinks"
+import ExternalLink from "../../components/externalLink"
 
-const ContactPage = () => (
+const Contact = () => (
   <section className="contact" id="Contact">
     <h2>Let's get in touch</h2>
     <p>
@@ -27,4 +27,4 @@ const ContactPage = () => (
   </section>
 )
 
-export default ContactPage
+export default Contact

@@ -1,10 +1,10 @@
-import octoProfilePreview from "../assets/images/octoprofile-preview.jpg"
-import sentesolPreview from "../assets/images/sentesol-preview.jpg"
-import siftaraPreview from "../assets/images/siftara-preview.jpg"
-import additionalProjects from "../data/additionalProjects"
-import featuredProjects from "../data/featuredProjects"
-import ExternalLink from "./externalLink"
-import TagList from "./tagList"
+import octoProfilePreview from "../../assets/images/octoprofile-preview.jpg"
+import sentesolPreview from "../../assets/images/sentesol-preview.jpg"
+import siftaraPreview from "../../assets/images/siftara-preview.jpg"
+import additionalProjects from "./additionalProjects"
+import featuredProjects from "./featuredProjects"
+import ExternalLink from "../../components/externalLink"
+import TagList from "../../components/tagList"
 
 const previews = {
   Siftara: siftaraPreview,
@@ -44,7 +44,7 @@ const ProjectSummary = ({ project }) => (
   </div>
 )
 
-const WorkPage = () => (
+const Work = () => (
   <section className="work" id="Projects">
     <h2>Selected projects</h2>
     {featuredProjects.map((project) => (
@@ -67,4 +67,4 @@ const WorkPage = () => (
   </section>
 )
 
-export default WorkPage
+export default Work

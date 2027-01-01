@@ -1,5 +1,5 @@
 import { useState } from "react"
-import { getTheme, setTheme } from "../utils/theme"
+import { getTheme, setTheme } from "../../styles/theme/theme"
 
 const SunIcon = () => (
   <>

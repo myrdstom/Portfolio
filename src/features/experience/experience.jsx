@@ -1,6 +1,6 @@
 import { useState } from "react"
-import employers from "../data/employers"
-import { formatPeriod, getSpan, getTimeline } from "../utils/timeline"
+import employers from "./employers"
+import { formatPeriod, getSpan, getTimeline } from "./timeline"
 
 const timeline = getTimeline(employers)
 
@@ -71,7 +71,7 @@ const RoleDetails = ({ job }) => (
   </article>
 )
 
-const ExperiencePage = () => {
+const Experience = () => {
   const [selectedId, setSelectedId] = useState(employers[0].id)
   const selectedJob = employers.find(({ id }) => id === selectedId)
 
@@ -86,4 +86,4 @@ const ExperiencePage = () => {
   )
 }
 
-export default ExperiencePage
+export default Experience
