@@ -2,68 +2,68 @@
   {
     "id": 0,
     "employer": "Pumas-AI",
-    "role": "Product Engineer",
-    "start": "2022-10",
+    "role": "Senior Product Engineer",
+    "location": "United States, remote",
+    "start": "2022-01",
     "end": null,
     "workDone": [
-      "Leading the technical development of PumasCP's agentic AI system, which runs pharmacometric workflows end to end, through to report generation.",
-      "Led UI design and implementation for AskPumas, a RAG-based AI assistant for pharmacometricians and researchers.",
-      "Built the TLF workflow and data wrangling system in PumasCP, a platform for managing NCA and BE projects."
+      "Lead the technical development of PumasCP's agentic AI system, which lets pharmacometricians run complex scientific workflows and generate reports in natural language, using ACP and MCP.",
+      "Led the development of AskPumas, a retrieval-augmented generation (RAG) assistant that answers technical questions about pharmacometric models and documentation, and provides first-line customer support through Freshdesk.",
+      "Played a key role in migrating PumasCP to a microservices architecture, and served as interim engineering team lead.",
+      "Developed scientific data management, visualisation and clinical decision-support features, including data transformation and reporting workflows."
     ]
   },
   {
     "id": 1,
     "employer": "Asili Agriculture",
-    "role": "Software Engineer",
-    "start": "2021-07",
+    "role": "Lead Backend Engineer",
+    "location": "Uganda, remote",
+    "start": "2021-11",
     "end": "2022-11",
     "workDone": [
-      "Worked across the frontend and backend of a digital agriculture platform for managing smallholder farmers, farm records and operational workflows.",
-      "Built backend services for seasonal production planning, loan applications, repayment tracking, farm mapping and crop produce management."
+      "Architected and led the backend development of a digital agriculture platform for an enterprise operating across tens of thousands of hectares and working with thousands of smallholder farmers.",
+      "Designed and built systems for seasonal production planning, agricultural financing, repayment tracking, farm mapping and produce management.",
+      "Added offline use and automatic data synchronisation, so field teams could keep working where the internet is unreliable.",
+      "Contributed to an administrative dashboard that digitised complex agricultural and financial operations."
     ]
   },
   {
     "id": 2,
-    "employer": "Juniqe",
+    "employer": "JUNIQE",
     "role": "Software Engineer",
+    "location": "Germany, remote",
     "start": "2021-02",
-    "end": "2021-11",
+    "end": "2021-10",
     "workDone": [
-      "Developed AWS Lambda functions behind the interactive web applications for Juniqe's wall-art section.",
-      "Added new features to Juniqe's React-based customer service tool."
+      "Developed serverless backend services with AWS Lambda to support interactive e-commerce experiences.",
+      "Added new features to the React-based platform used by JUNIQE's customer service team.",
+      "Worked across the stack with React, Node.js, commercetools and AWS."
     ]
   },
   {
     "id": 3,
     "employer": "Aimform",
     "role": "Software Engineer",
+    "location": "Hungary, remote",
     "start": "2019-10",
     "end": "2021-01",
     "workDone": [
-      "Designed, developed and implemented software for a range of clients, from simple APIs to data analysis and visualization.",
-      "Discussed progress with customers, collected feedback at each stage and addressed their concerns directly.",
-      "Tested software to uncover bugs and performance issues before launch."
+      "Designed and delivered custom software for clients in several industries, from backend APIs to data analysis and visualisation applications.",
+      "Worked directly with clients to understand their requirements, refine solutions and act on feedback throughout development.",
+      "Tested software and improved its performance and reliability before deployment."
     ]
   },
   {
     "id": 4,
     "employer": "Andela",
     "role": "Software Engineer",
+    "location": "Uganda",
     "start": "2018-11",
     "end": "2019-09",
     "workDone": [
-      "Engineered and maintained major features of the app that manages Andela's engineer placement process.",
-      "Collaborated with developers across multiple time zones, from requirement gathering to production releases."
-    ]
-  },
-  {
-    "id": 5,
-    "employer": "March 5 Design",
-    "role": "Software Engineer",
-    "start": "2017-11",
-    "end": "2018-08",
-    "workDone": [
-      "Developed and maintained applications for various clients using Python, Flask, WordPress, JavaScript, HTML and (S)CSS."
+      "Developed and maintained core features of Andela's internal engineering talent placement platform.",
+      "Collaborated with globally distributed engineering teams, from requirements gathering to production deployment.",
+      "Built full-stack applications using React, Django, Node.js, PostgreSQL and MongoDB."
     ]
   }
 ]

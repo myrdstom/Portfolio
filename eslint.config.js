@@ -4,7 +4,7 @@ import { defineConfig, globalIgnores } from "eslint/config"
 import globals from "globals"
 
 export default defineConfig([
-  globalIgnores(["build"]),
+  globalIgnores(["build", "public/classic"]),
   {
     files: ["**/*.{js,jsx}"],
     extends: [js.configs.recommended, reactHooks.configs.flat.recommended],

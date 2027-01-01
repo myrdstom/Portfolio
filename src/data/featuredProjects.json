@@ -2,7 +2,8 @@
   {
     "id": 3,
     "projectName": "Siftara",
-    "description": "WhatsApp has too much noise. Siftara is a simpler Mac inbox that picks out the messages that matter to you. Privacy inspired it: many AI assistants send your data to models in the cloud, while Siftara sorts your messages on your own computer, using Ollama and Sunflower, an open model from Uganda's Sunbird AI. It's in early development, and I plan to expand it beyond WhatsApp.",
+    "tagline": "Privacy-first AI for personal communication",
+    "description": "Siftara is a desktop app that uses on-device AI to pick out important WhatsApp messages and reduce information overload. It's designed with privacy in mind: messages are processed on your own computer using Ollama and Sunflower, an open language model from Uganda's Sunbird AI. It's in early development, and I plan to support other messaging platforms.",
     "githubLink": "https://github.com/siftara-io/siftara",
     "technologies": [
       "TypeScript",
@@ -16,14 +17,15 @@
   {
     "id": 2,
     "projectName": "$entesol",
-    "description": "An application that offers several financing solutions to a small group of clients. It's still a work in progress, with significant portions being rewritten.",
+    "tagline": "Financial services management",
+    "description": "An application for running financing services for a select group of clients. It brings their financial records and day-to-day operations into one place.",
     "githubLink": "https://github.com/SenteSol/finance-app",
     "videoLink": "https://www.loom.com/share/3f024094d2c24a03a824c4f132ca4b22",
     "applicationLink": "https://quizzical-snyder-adfaf2.netlify.app",
     "technologies": [
       "React",
       "Redux",
-      "Node",
+      "Node.js",
       "Express",
       "MongoDB",
       "Highcharts"
@@ -32,7 +34,8 @@
   {
     "id": 1,
     "projectName": "OctoProfile",
-    "description": "A nicer look at your GitHub profile and repos. It includes a summary of your bio, charts of your top languages and most starred repos, and a list of your most popular work.",
+    "tagline": "GitHub profile analytics",
+    "description": "An interactive dashboard that turns a GitHub profile into charts of programming languages, popular repositories and development activity.",
     "githubLink": "https://github.com/myrdstom/Octo-Profile",
     "videoLink": "https://www.loom.com/share/064a7a2dfa15404aaa691a45e1b90b13",
     "applicationLink": "https://trusting-snyder-8aafe8.netlify.app/",

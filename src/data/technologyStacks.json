@@ -1,10 +1,41 @@
 {
-  "technologies": [
-    "TypeScript",
-    "React",
-    "React Query",
-    "Node",
-    "Express",
-    "Julia"
+  "expertise": [
+    {
+      "area": "Languages",
+      "technologies": [
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Julia",
+        "PHP",
+        "SQL"
+      ]
+    },
+    {
+      "area": "Frontend",
+      "technologies": ["React", "Redux", "TanStack Query"]
+    },
+    {
+      "area": "Backend",
+      "technologies": ["Node.js", "Express", "FastAPI", "Django", "Flask"]
+    },
+    {
+      "area": "AI and LLMs",
+      "technologies": ["Agentic AI", "MCP", "ACP", "RAG", "Ollama"]
+    },
+    {
+      "area": "Databases",
+      "technologies": [
+        "PostgreSQL",
+        "MongoDB",
+        "DynamoDB",
+        "Pinecone",
+        "SQLite"
+      ]
+    },
+    {
+      "area": "Infrastructure",
+      "technologies": ["AWS", "Docker", "Terraform", "CI/CD"]
+    }
   ]
 }

@@ -1,13 +1,15 @@
 const SummaryPage = () => (
   <section className="summary" id="Summary">
-    <h1>I make complex tools feel simple</h1>
+    <h1>I build software that simplifies complexity</h1>
     <p>
-      Hi, I'm Paul, a product engineer in Kampala, Uganda. I'm currently
-      building AI tools for pharmacometricians at Pumas-AI.
+      I'm Paul Kayongo, a Senior Product Engineer based in Kampala, Uganda, with
+      over eight years of experience building software across industries. I lead
+      the technical development of an agentic AI platform for pharmacometricians
+      at Pumas-AI.
     </p>
     <div className="summary__actions">
-      <a className="button" href="#Work">
-        See my work
+      <a className="button" href="#Projects">
+        View my work
       </a>
       <a className="button button--light" href="#Contact">
         Get in touch

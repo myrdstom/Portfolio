@@ -1,6 +1,5 @@
 import portrait from "../assets/images/portrait.jpg"
-import { technologies } from "../data/technologyStacks"
-import TagList from "./tagList"
+import { expertise } from "../data/technologyStacks"
 
 const AboutPage = () => (
   <section className="about" id="About">
@@ -13,11 +12,33 @@ const AboutPage = () => (
     <div>
       <h2>About me</h2>
       <p>
-        I'm an engineer based in Kampala, Uganda. I enjoy turning complex
-        problems into simple, beautiful, intuitive and performant experiences.
+        I'm a software engineer with a background in statistics. I've built
+        products for healthcare, agriculture, e-commerce and enterprise
+        software.
       </p>
-      <p>Here are a few technologies I've been working with recently.</p>
-      <TagList label="Technologies" items={technologies} />
+      <p>
+        I've worked with distributed teams across Africa, Europe and North
+        America, in roles ranging from hands-on development to system
+        architecture and technical leadership.
+      </p>
+      <p>
+        My recent work focuses on applied AI, particularly agentic systems,
+        retrieval-augmented generation and adding large language models to
+        existing products.
+      </p>
+      <p>
+        I enjoy understanding how people work, solving hard technical problems
+        and taking products from first concept through to production.
+      </p>
+      <h3>Technical expertise</h3>
+      <dl className="expertise">
+        {expertise.map(({ area, technologies }) => (
+          <div key={area}>
+            <dt>{area}</dt>
+            <dd>{technologies.join(", ")}</dd>
+          </div>
+        ))}
+      </dl>
     </div>
   </section>
 )

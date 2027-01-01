@@ -62,6 +62,7 @@ const RoleDetails = ({ job }) => (
     <h3>{job.role}</h3>
     <p className="role__employer">{job.employer}</p>
     <p className="role__period">{formatPeriod(job)}</p>
+    <p>{job.location}</p>
     <ul>
       {job.workDone.map((item) => (
         <li key={item}>{item}</li>
@@ -77,8 +78,7 @@ const ExperiencePage = () => {
   return (
     <section className="experience" id="Experience">
       <div className="experience__chart">
-        <h2>Where I've worked</h2>
-        <p>Choose a company to see what I did there.</p>
+        <h2>Professional experience</h2>
         <CareerChart selectedId={selectedId} onSelect={setSelectedId} />
       </div>
       <RoleDetails job={selectedJob} />
